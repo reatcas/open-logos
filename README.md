@@ -10,6 +10,8 @@ These are unofficial proposals. Unless a page says otherwise, the institution ha
 |-|-|-|
 | [<img src="logos/juan-lindo/png/juan-lindo-color-on-white-512.png" width="120" alt="Crest of Instituto Juan Lindo, redesigned"><br>Instituto Juan Lindo](logos/juan-lindo) | Trinidad, Santa Bárbara, Honduras | [Download](packages/juan-lindo.zip) |
 
+In preparation: Instituto La Independencia, Instituto Eulogio Galeano Trejo.
+
 [Download the whole collection](https://github.com/reatcas/open-logos/archive/refs/heads/main.zip)
 
 ## Which file to use

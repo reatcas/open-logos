@@ -671,8 +671,17 @@
       }
      ]
     }
-   ]
+   ],
+   "share": "logos/juan-lindo/share.png"
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-26",
+ "planned": [
+  {
+   "name": "Instituto La Independencia"
+  },
+  {
+   "name": "Instituto Eulogio Galeano Trejo"
+  }
+ ]
 }
