@@ -1,0 +1,678 @@
+{
+ "version": 1,
+ "logos": [
+  {
+   "name": "Instituto Juan Lindo",
+   "place": {
+    "en": "Trinidad, Santa Bárbara, Honduras",
+    "es": "Trinidad, Santa Bárbara, Honduras"
+   },
+   "status": "proposal",
+   "summary": {
+    "en": "A flat redesign of the school crest that prints clearly at any size, in color or in a single ink.",
+    "es": "Un rediseño plano del escudo del instituto, que se imprime con claridad en cualquier tamaño, a color o a una sola tinta."
+   },
+   "story": {
+    "en": [
+     "The crest keeps the elements of the original: the shield with the initials, the rising sun, the laurel, the fist, the founding date and the motto “Forjamos el futuro de la patria”.",
+     "The gradients are gone. Four flat colors, one typeface and one closed ring replace them, so the crest works on a uniform, a stamp, a letterhead or a phone screen.",
+     "Every letter and line is a vector shape. In the one-ink versions the white parts are real openings, ready for cutting, engraving and embroidery."
+    ],
+    "es": [
+     "El escudo conserva los elementos del original: el blasón con las iniciales, el sol naciente, el laurel, el puño, la fecha de fundación y el lema «Forjamos el futuro de la patria».",
+     "Los degradados desaparecen. Cuatro colores planos, una sola tipografía y un anillo cerrado ocupan su lugar, para que el escudo funcione en un uniforme, un sello, un membrete o la pantalla de un teléfono.",
+     "Cada letra y cada línea es una forma vectorial. En las versiones a una tinta, las partes blancas son aberturas reales, listas para corte, grabado y bordado."
+    ]
+   },
+   "colors": [
+    {
+     "name": {
+      "en": "Navy",
+      "es": "Azul"
+     },
+     "hex": "#0D2542"
+    },
+    {
+     "name": {
+      "en": "Gold",
+      "es": "Dorado"
+     },
+     "hex": "#E4AA28"
+    },
+    {
+     "name": {
+      "en": "Green",
+      "es": "Verde"
+     },
+     "hex": "#24773F"
+    },
+    {
+     "name": {
+      "en": "White",
+      "es": "Blanco"
+     },
+     "hex": "#FFFFFF"
+    }
+   ],
+   "slug": "juan-lindo",
+   "preview": "logos/juan-lindo/svg/juan-lindo-color.svg",
+   "previewDark": "logos/juan-lindo/svg/juan-lindo-color-dark.svg",
+   "package": {
+    "path": "packages/juan-lindo.zip",
+    "bytes": 13309109
+   },
+   "variants": [
+    {
+     "id": "color",
+     "name": {
+      "en": "Full color",
+      "es": "A color"
+     },
+     "use": {
+      "en": "The main version, for light backgrounds.",
+      "es": "La versión principal, para fondos claros."
+     },
+     "files": [
+      {
+       "format": "svg",
+       "background": "transparent",
+       "path": "logos/juan-lindo/svg/juan-lindo-color.svg",
+       "bytes": 69578
+      },
+      {
+       "format": "pdf",
+       "background": "transparent",
+       "path": "logos/juan-lindo/pdf/juan-lindo-color.pdf",
+       "bytes": 60092
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-color-512.png",
+       "bytes": 47833
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-color-1024.png",
+       "bytes": 108397
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-color-2048.png",
+       "bytes": 241331
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-color-4096.png",
+       "bytes": 545111
+      },
+      {
+       "format": "svg",
+       "background": "white",
+       "path": "logos/juan-lindo/svg/juan-lindo-color-on-white.svg",
+       "bytes": 69641
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-color-on-white-512.png",
+       "bytes": 48276
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-color-on-white-1024.png",
+       "bytes": 109466
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-color-on-white-2048.png",
+       "bytes": 244991
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-color-on-white-4096.png",
+       "bytes": 547775
+      }
+     ]
+    },
+    {
+     "id": "color-dark",
+     "name": {
+      "en": "Full color for dark backgrounds",
+      "es": "A color para fondos oscuros"
+     },
+     "use": {
+      "en": "Stands on a white base, for dark backgrounds and photographs.",
+      "es": "Lleva una base blanca, para fondos oscuros y fotografías."
+     },
+     "files": [
+      {
+       "format": "svg",
+       "background": "transparent",
+       "path": "logos/juan-lindo/svg/juan-lindo-color-dark.svg",
+       "bytes": 69742
+      },
+      {
+       "format": "pdf",
+       "background": "transparent",
+       "path": "logos/juan-lindo/pdf/juan-lindo-color-dark.pdf",
+       "bytes": 62767
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-color-dark-512.png",
+       "bytes": 50781
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-color-dark-1024.png",
+       "bytes": 114429
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-color-dark-2048.png",
+       "bytes": 255183
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-color-dark-4096.png",
+       "bytes": 573978
+      },
+      {
+       "format": "svg",
+       "background": "black",
+       "path": "logos/juan-lindo/svg/juan-lindo-color-dark-on-black.svg",
+       "bytes": 69805
+      },
+      {
+       "format": "png",
+       "background": "black",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-color-dark-on-black-512.png",
+       "bytes": 50808
+      },
+      {
+       "format": "png",
+       "background": "black",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-color-dark-on-black-1024.png",
+       "bytes": 116887
+      },
+      {
+       "format": "png",
+       "background": "black",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-color-dark-on-black-2048.png",
+       "bytes": 256999
+      },
+      {
+       "format": "png",
+       "background": "black",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-color-dark-on-black-4096.png",
+       "bytes": 575938
+      }
+     ]
+    },
+    {
+     "id": "grayscale",
+     "name": {
+      "en": "Grayscale",
+      "es": "Escala de grises"
+     },
+     "use": {
+      "en": "For documents printed without color.",
+      "es": "Para documentos impresos sin color."
+     },
+     "files": [
+      {
+       "format": "svg",
+       "background": "transparent",
+       "path": "logos/juan-lindo/svg/juan-lindo-grayscale.svg",
+       "bytes": 69578
+      },
+      {
+       "format": "pdf",
+       "background": "transparent",
+       "path": "logos/juan-lindo/pdf/juan-lindo-grayscale.pdf",
+       "bytes": 60071
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-grayscale-512.png",
+       "bytes": 48624
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-grayscale-1024.png",
+       "bytes": 110461
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-grayscale-2048.png",
+       "bytes": 246841
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-grayscale-4096.png",
+       "bytes": 554184
+      },
+      {
+       "format": "svg",
+       "background": "white",
+       "path": "logos/juan-lindo/svg/juan-lindo-grayscale-on-white.svg",
+       "bytes": 69641
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-grayscale-on-white-512.png",
+       "bytes": 49281
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-grayscale-on-white-1024.png",
+       "bytes": 115215
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-grayscale-on-white-2048.png",
+       "bytes": 257793
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-grayscale-on-white-4096.png",
+       "bytes": 576366
+      }
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "en": "Black, one ink",
+      "es": "Negro, una tinta"
+     },
+     "use": {
+      "en": "For stamps, engraving, cutting and photocopies.",
+      "es": "Para sellos, grabado, corte y fotocopias."
+     },
+     "files": [
+      {
+       "format": "svg",
+       "background": "transparent",
+       "path": "logos/juan-lindo/svg/juan-lindo-black.svg",
+       "bytes": 60379
+      },
+      {
+       "format": "pdf",
+       "background": "transparent",
+       "path": "logos/juan-lindo/pdf/juan-lindo-black.pdf",
+       "bytes": 55977
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-black-512.png",
+       "bytes": 44344
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-black-1024.png",
+       "bytes": 100054
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-black-2048.png",
+       "bytes": 221844
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-black-4096.png",
+       "bytes": 492774
+      },
+      {
+       "format": "svg",
+       "background": "white",
+       "path": "logos/juan-lindo/svg/juan-lindo-black-on-white.svg",
+       "bytes": 60442
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-black-on-white-512.png",
+       "bytes": 44078
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-black-on-white-1024.png",
+       "bytes": 101701
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-black-on-white-2048.png",
+       "bytes": 225861
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-black-on-white-4096.png",
+       "bytes": 502546
+      }
+     ]
+    },
+    {
+     "id": "white",
+     "name": {
+      "en": "White, one ink",
+      "es": "Blanco, una tinta"
+     },
+     "use": {
+      "en": "For dark fabric, glass and dark backgrounds.",
+      "es": "Para telas oscuras, vidrio y fondos oscuros."
+     },
+     "files": [
+      {
+       "format": "svg",
+       "background": "transparent",
+       "path": "logos/juan-lindo/svg/juan-lindo-white.svg",
+       "bytes": 60379
+      },
+      {
+       "format": "pdf",
+       "background": "transparent",
+       "path": "logos/juan-lindo/pdf/juan-lindo-white.pdf",
+       "bytes": 55979
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-white-512.png",
+       "bytes": 44344
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-white-1024.png",
+       "bytes": 100054
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-white-2048.png",
+       "bytes": 221844
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-white-4096.png",
+       "bytes": 492774
+      },
+      {
+       "format": "svg",
+       "background": "black",
+       "path": "logos/juan-lindo/svg/juan-lindo-white-on-black.svg",
+       "bytes": 60442
+      },
+      {
+       "format": "png",
+       "background": "black",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-white-on-black-512.png",
+       "bytes": 44886
+      },
+      {
+       "format": "png",
+       "background": "black",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-white-on-black-1024.png",
+       "bytes": 99789
+      },
+      {
+       "format": "png",
+       "background": "black",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-white-on-black-2048.png",
+       "bytes": 221577
+      },
+      {
+       "format": "png",
+       "background": "black",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-white-on-black-4096.png",
+       "bytes": 492529
+      }
+     ]
+    },
+    {
+     "id": "navy",
+     "name": {
+      "en": "Navy, one ink",
+      "es": "Azul, una tinta"
+     },
+     "use": {
+      "en": "For letterheads and one-color printing.",
+      "es": "Para membretes e impresión a un color."
+     },
+     "files": [
+      {
+       "format": "svg",
+       "background": "transparent",
+       "path": "logos/juan-lindo/svg/juan-lindo-navy.svg",
+       "bytes": 60379
+      },
+      {
+       "format": "pdf",
+       "background": "transparent",
+       "path": "logos/juan-lindo/pdf/juan-lindo-navy.pdf",
+       "bytes": 55988
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-navy-512.png",
+       "bytes": 43442
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-navy-1024.png",
+       "bytes": 97105
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-navy-2048.png",
+       "bytes": 212163
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-navy-4096.png",
+       "bytes": 464784
+      },
+      {
+       "format": "svg",
+       "background": "white",
+       "path": "logos/juan-lindo/svg/juan-lindo-navy-on-white.svg",
+       "bytes": 60442
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-navy-on-white-512.png",
+       "bytes": 44220
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-navy-on-white-1024.png",
+       "bytes": 99595
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-navy-on-white-2048.png",
+       "bytes": 218548
+      },
+      {
+       "format": "png",
+       "background": "white",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-navy-on-white-4096.png",
+       "bytes": 479332
+      }
+     ]
+    },
+    {
+     "id": "gold",
+     "name": {
+      "en": "Gold, one ink",
+      "es": "Dorado, una tinta"
+     },
+     "use": {
+      "en": "For foil, embroidery and covers.",
+      "es": "Para estampado, bordado y portadas."
+     },
+     "files": [
+      {
+       "format": "svg",
+       "background": "transparent",
+       "path": "logos/juan-lindo/svg/juan-lindo-gold.svg",
+       "bytes": 60379
+      },
+      {
+       "format": "pdf",
+       "background": "transparent",
+       "path": "logos/juan-lindo/pdf/juan-lindo-gold.pdf",
+       "bytes": 55986
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-gold-512.png",
+       "bytes": 43553
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-gold-1024.png",
+       "bytes": 97336
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-gold-2048.png",
+       "bytes": 212921
+      },
+      {
+       "format": "png",
+       "background": "transparent",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-gold-4096.png",
+       "bytes": 467899
+      },
+      {
+       "format": "svg",
+       "background": "black",
+       "path": "logos/juan-lindo/svg/juan-lindo-gold-on-black.svg",
+       "bytes": 60442
+      },
+      {
+       "format": "png",
+       "background": "black",
+       "size": 512,
+       "path": "logos/juan-lindo/png/juan-lindo-gold-on-black-512.png",
+       "bytes": 43757
+      },
+      {
+       "format": "png",
+       "background": "black",
+       "size": 1024,
+       "path": "logos/juan-lindo/png/juan-lindo-gold-on-black-1024.png",
+       "bytes": 96117
+      },
+      {
+       "format": "png",
+       "background": "black",
+       "size": 2048,
+       "path": "logos/juan-lindo/png/juan-lindo-gold-on-black-2048.png",
+       "bytes": 213522
+      },
+      {
+       "format": "png",
+       "background": "black",
+       "size": 4096,
+       "path": "logos/juan-lindo/png/juan-lindo-gold-on-black-4096.png",
+       "bytes": 469354
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
+}

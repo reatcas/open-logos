@@ -1,0 +1,18 @@
+name: Suggest a change / Sugerir un cambio
+description: Propose an improvement to a logo. / Propón una mejora para un logo.
+title: "[logo] "
+body:
+  - type: input
+    id: logo
+    attributes:
+      label: Logo
+      placeholder: Instituto Juan Lindo
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What would you change, and why? / ¿Qué cambiarías y por qué?
+      description: You can drop a picture here. / Puedes arrastrar una imagen aquí.
+    validations:
+      required: true
